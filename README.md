@@ -77,6 +77,8 @@ Projekt wykorzystuje plik `.env` do przechowywania danych dostępowych, aby nie 
     ```
 3.  Upewnij się, że plik `.gitignore` zawiera linię `.env`, aby nie wysłać haseł na GitHub.
 
+![Wykres InfluxDB](images/InfluxDB.png)
+
 ## 🔄 Automatyczny start (Systemd)
 Aby skrypt uruchamiał się automatycznie po każdym restarcie Raspberry Pi:
 
