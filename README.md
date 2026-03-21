@@ -117,6 +117,8 @@ Skonfiguruj źródło danych InfluxDB (SQL/Flight) i utwórz panele:
     * Ustaw zakres na 24h w "Query Options" (`Relative time: 24h`).
     * Włącz "Time range picker" w ustawieniach Public Dashboard, aby pozwolić użytkownikom na zmianę skali czasu.
 
+![Wykres Grafana](images/Grafana.png)
+
 ## 🔌 Hardware & Credits
 Projekt bazuje na:
 * **DFRobot Gravity: Geiger Counter Module** – [Dokumentacja techniczna (Wiki)](https://wiki.dfrobot.com/sen0463/#tech_specs).
