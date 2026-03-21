@@ -2,6 +2,8 @@
 
 System monitorowania promieniowania jonizującego (tła) w czasie rzeczywistym zlokalizowany w Warszawie (Kabaty). Projekt wykorzystuje Raspberry Pi do zliczania impulsów z licznika Geigera i przesyłania danych do chmury InfluxDB, z wizualizacją w profesjonalnym dashboardzie Grafana.
 
+![Opis obrazka](images/chart.png)
+
 ## ⚙️ Architektura Systemu
 * **Hardware:** Raspberry Pi + Gravity: Geiger Counter Module (SEN0463).
 * **Baza Danych:** InfluxDB Cloud (Serverless).
