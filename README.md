@@ -32,26 +32,26 @@ Kliknij Install, wybierz tryb Bridge lub Host (zalecany Bridge z mapowaniem port
 2. Konfiguracja Wolumenów (Ważne!)
 Aby dane nie zniknęły po restarcie kontenera, w ustawieniach Advanced Settings > Storage zmapuj folder na QNAP:
 
-`/v2/influxdb/data` -> Twój folder na QNAP (np. /share/Docker/influxdb/data)
+`/v2/influxdb/data` -> Twój folder na QNAP (np. `/share/Docker/influxdb/data`)
 
-`/v2/influxdb/config` -> Twój folder na QNAP (np. /share/Docker/influxdb/config)
+`/v2/influxdb/config` -> Twój folder na QNAP (np. `/share/Docker/influxdb/config`)
 
 3. Połączenie lokalnego QNAP z InfluxDB Cloud
 Aby Twoje dane z QNAP trafiały do chmury automatycznie, możesz wykorzystać funkcję Replication (dostępna w InfluxDB 2.x):
 
-Zaloguj się do panelu InfluxDB na QNAP (http://ip-qnap:8086).
+Zaloguj się do panelu InfluxDB na QNAP (`http://ip-qnap:8086`).
 
-Przejdź do Data > Replications.
+Przejdź do **Data** > **Replications**.
 
-Kliknij + Create Replication:
+Kliknij + **Create Replication**:
 
-Name: Cloud-Mirror
+**Name**: `Cloud-Mirror`
 
-Remote ID: Musisz najpierw stworzyć "Remote Connection" używając danych ze swojego konta InfluxDB Cloud (URL i Token).
+**Remote ID**: Musisz najpierw stworzyć "Remote Connection" używając danych ze swojego konta InfluxDB Cloud (URL i Token).
 
-Local Bucket: radiation (Twój lokalny bucket na QNAP).
+**Local Bucket**: `radiation` (Twój lokalny bucket na QNAP).
 
-Remote Bucket: radiation (Twój bucket w chmurze).
+**Remote Bucket**: `radiation` (Twój bucket w chmurze).
 
 Dzięki temu każdy pomiar zapisany na QNAP zostanie automatycznie "wypchnięty" do chmury, gdy tylko pojawi się połączenie z internetem.
 
